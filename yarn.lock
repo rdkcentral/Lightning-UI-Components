@@ -2374,7 +2374,7 @@ __metadata:
     jest-watch-typeahead: ^2.2.1
     mochawesome-merge: ^4.2.1
     prettier: ^2.7.1
-    rollup: ^3.29.5
+    rollup: ^3.30.0
     rollup-plugin-dts: 5.2.0
     rollup-plugin-peer-deps-external: ^2.2.4
     rollup-plugin-terser: ^7.0.2
@@ -2429,7 +2429,7 @@ __metadata:
     jest-environment-jsdom: ^29.3.1
     jest-webgl-canvas-mock: ^0.2.3
     lightning-ui-docs: "workspace:^"
-    rollup: ^3.29.5
+    rollup: ^3.30.0
     semantic-release: ^19.0.5
     semantic-release-monorepo: ^7.0.5
   peerDependencies:
@@ -14789,9 +14789,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rollup@npm:^3.29.5":
-  version: 3.29.5
-  resolution: "rollup@npm:3.29.5"
+"rollup@npm:^3.30.0":
+  version: 3.30.0
+  resolution: "rollup@npm:3.30.0"
   dependencies:
     fsevents: ~2.3.2
   dependenciesMeta:
@@ -14799,7 +14799,7 @@ __metadata:
       optional: true
   bin:
     rollup: dist/bin/rollup
-  checksum: 6f8304e58ac8170a715e61e46c4aa674b2ae2587ed2a712dab58f72e5e54803ae40b485fbe6b3e6a694f4c8f7a59ab936ccf9f6b686c7cfd1f1970fa9ecadf1a
+  checksum: b32c84f29aeb29762aa0a2b588288ca3cd0fdbd19b0f766b4f3cba9d1d7a980f540f54a4a28047da4197f33f7ade9655cc9cec1a855292f69aca504d81bd5fbf
   languageName: node
   linkType: hard
 
