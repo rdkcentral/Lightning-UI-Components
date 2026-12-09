@@ -30,7 +30,7 @@
     "@lightningjs/core": ">=2.0.0 <=2.11.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.19.3",
+    "@babel/core": "^7.29.6",
     "@babel/plugin-transform-nullish-coalescing-operator": "^7.23.4",
     "@lightningjs/ui-components-test-utils": "workspace:^",
     "@mdx-js/react": "^1.6.22",

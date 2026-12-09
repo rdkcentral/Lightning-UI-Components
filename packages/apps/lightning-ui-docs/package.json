@@ -10,7 +10,7 @@
     "styleDocs": "node bin/translationScript.js"
   },
   "devDependencies": {
-    "@babel/core": "^7.19.6",
+    "@babel/core": "^7.29.6",
     "@babel/plugin-transform-runtime": "^7.19.1",
     "@babel/preset-env": "^7.19.3",
     "@lightningjs/core": "2.11.0",
